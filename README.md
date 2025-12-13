@@ -16,9 +16,9 @@ Console output shows the thread name, company name, and the current leak size in
 
 ```bash
 # Compile
-javac LeakDemo.java
+javac -d . LeakDemo.java
 
 # Run with restricted heap and heap dump generation on HeapDumpOnOutOfMemoryError
-java -Xms32m -Xmx32m -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=./leaky.hprof LeakDemo
+java -Xms32m -Xmx32m -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=./leaky.hprof thesis.memoryleak.LeakDemo
 ```
 
